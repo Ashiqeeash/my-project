@@ -1,0 +1,5 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+.themeforest.net	TRUE	/	FALSE	1999999999	__cf_bm	yhYcKgtQL8isqet1ssKWeL3IDBUg8WxTSz8nP9BczMk-1768989011-1.0.1.1-g_9L0e9Q6I2evob28Bk5DzxzkXchuE6RYUuRgkxfDgKjqUjcqaGdrj1yKZF7f4Rq_Vtw_zgA1F6eG7X9RCAROxvT3wYUNbZkIJTTXmBIbRE
+preview.themeforest.net	TRUE	/	FALSE	1999999999	SameSite	None
+
